@@ -1,0 +1,31 @@
+{
+  "name": "mui-veerswap-address-input",
+  "version": "1.0.0",
+  "description": "Material UI TextField input component with offline multi-chain crypto address and destination-tag/memo validation.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "license": "MIT",
+  "homepage": "https://veerswap.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/naonao7k7k-cloud/mui-veerswap-address-input.git"
+  },
+  "keywords": [
+    "mui",
+    "material-ui",
+    "react",
+    "crypto",
+    "web3",
+    "address",
+    "validator",
+    "memo",
+    "form"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "@mui/material": ">=5.0.0"
+  },
+  "dependencies": {
+    "veerswap-address-validator": "^1.1.0"
+  }
+}
